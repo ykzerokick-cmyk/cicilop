@@ -1,0 +1,22 @@
+PANDUAN GALERI FOTO & AUDIO
+
+1. Buka folder ini di Visual Studio Code (File > Open Folder).
+2. Masukkan 6 foto ke folder assets dengan nama:
+   foto1.jpeg
+   foto2.jpeg
+   foto3.jpeg
+   foto4.jpeg
+   foto5.jpeg
+   foto6.jpeg
+3. Masukkan audio MP3 ke folder assets dengan nama:
+   audio.mp3
+4. Jalankan index.html dengan ekstensi Live Server (klik kanan > Open with Live Server),
+   atau buka index.html langsung di browser.
+
+CATATAN:
+- Gunakan format JPEG untuk foto dan MP3 untuk audio.
+- Jika foto/audio Anda memiliki nama atau format berbeda, ubah nama file agar sama
+  dengan daftar di atas, atau sesuaikan alamat file pada bagian CFG di index.html.
+- Foto dan audio tidak dapat diganti melalui tombol di halaman website.
+- Browser memblokir autoplay. Tekan tombol musik atau tombol hati untuk mulai memutar audio.
+- Jika audio gagal dimuat, pastikan file assets/audio.mp3 adalah MP3 yang valid dan jalankan halaman melalui Live Server.

@@ -1,0 +1,1 @@
+Letakkan foto1.jpg sampai foto5.jpg dan audio.mp3 di folder assets ini.
